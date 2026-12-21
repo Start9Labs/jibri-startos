@@ -16,7 +16,7 @@ export const manifest = setupManifest({
   hardwareRequirements: { ram: 4 * 1024 ** 3 },
   images: {
     jibri: {
-      source: { dockerTag: 'ghcr.io/jitsi/jibri:stable-11509-2' },
+      source: { dockerTag: 'ghcr.io/jitsi/jibri:stable-11653' },
       arch: ['x86_64', 'aarch64'],
     },
   },
